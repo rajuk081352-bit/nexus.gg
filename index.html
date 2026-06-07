@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Mobile</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+text-align:center;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.container{
+max-width:500px;
+width:100%;
+}
+
+.logo{
+width:180px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.subtitle{
+color:#a0a0a0;
+margin-bottom:30px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:15px;
+margin:12px 0;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.download{
+background:#007bff;
+color:white;
+}
+
+.discord{
+background:#5865F2;
+color:white;
+}
+
+.footer{
+margin-top:25px;
+color:#777;
+font-size:14px;
+}
+
+.menu-btn{
+position:fixed;
+top:20px;
+right:20px;
+background:#0a84ff;
+color:white;
+border:none;
+font-size:24px;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+z-index:1000;
+}
+
+.menu{
+display:none;
+position:fixed;
+top:70px;
+right:20px;
+background:#111;
+border-radius:10px;
+overflow:hidden;
+z-index:1000;
+min-width:180px;
+}
+
+.menu a{
+display:block;
+padding:12px 20px;
+color:white;
+text-decoration:none;
+}
+
+.menu a:hover{
+background:#222;
+}
+</style>
+</head>
+
+<body>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<div id="menu" class="menu">
+<a href="#">Home</a>
+<a href="#">Download</a>
+<a href="https://discord.gg/6feq33Uqz">Discord</a>
+</div>
+
+<div class="container">
+
+<img src="logo.png" class="logo" alt="Nexus Logo">
+
+<h1>Nexus Mobile</h1>
+
+<p class="subtitle">
+Next-generation mobile gaming experience
+</p>
+
+<a href="#" class="btn download">
+APK Coming Soon
+</a>
+
+<a href="https://discord.gg/6feq33Uqz" class="btn discord">
+Join Discord
+</a>
+
+<div class="footer">
+© 2026 Nexus Mobile
+</div>
+
+</div>
+
+<script>
+function toggleMenu() {
+var menu = document.getElementById("menu");
+menu.style.display =
+menu.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
